@@ -77,7 +77,7 @@ backhome_button = WebDriverWait(driver, 10).until(
 backhome_button.click()
 
 
-# time.sleep(5)
+time.sleep(5)
 
 
 driver.quit()
